@@ -1,0 +1,44 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+
+# Build output
+/build/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Pods/
+ios/Runner.xcworkspace
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Android build output
+android/.gradle/
+android/app/build/
+android/app/**/*.iml
+
+# IntelliJ/Android Studio related
+.idea/
+*.iml
+*.ipr
+*.iws
+*.log
+*.hprof
+
+# VS Code
+.vscode/
+
+# Generated files
+*.lock
+*.tmp
+*.swp
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
